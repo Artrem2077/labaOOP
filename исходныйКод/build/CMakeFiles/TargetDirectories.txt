@@ -1,0 +1,3 @@
+C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/CMakeFiles/game.dir
+C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/CMakeFiles/ZERO_CHECK.dir

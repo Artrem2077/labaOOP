@@ -1,0 +1,16 @@
+{
+    "move_up": "w",
+    "move_down": "s",
+    "move_left": "a",
+    "move_right": "d",
+    "quit": "q",
+    "end_turn": "e",
+    "heal": "heal",
+    "hit_around": "aoe",
+    "teleport": "tp",
+    "ranged_hit": "range",
+    "swap_render": "v",
+    "use_item": "use",
+    "save": "save",
+    "load": "load"
+}

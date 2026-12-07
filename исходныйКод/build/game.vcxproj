@@ -1,0 +1,537 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{FF0F2EAB-70B6-34B9-832B-00883195FE5A}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>game</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">game.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">game</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">game.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">game</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">game.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">game</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">game.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">game</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/Debug/game.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/Debug/game.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/Release/game.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/Release/game.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/MinSizeRel/game.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/MinSizeRel/game.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/RelWithDebInfo/game.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/RelWithDebInfo/game.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы" "-BC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build" --check-stamp-file "C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeCCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeCXXCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeRCCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы" "-BC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build" --check-stamp-file "C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeCCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeCXXCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeRCCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы" "-BC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build" --check-stamp-file "C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeCCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeCXXCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeRCCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы" "-BC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build" --check-stamp-file "C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeCCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeCXXCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeRCCompiler.cmake;C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\4.4.3\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\star.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\Cell.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\GameBoard.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\CombatSystem.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\EntitiesController.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\GameController.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\MovmentSystem.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\AIController.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\VisionSystem.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\CommandSystem.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Robot.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Unit.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\RobotFactory.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\ConsoleInput.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\FileInputConfig.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\ConsoleBaseRenderer.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\FileRenderer.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\AbilityRender.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\BoardRenderer.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\StatsRenderer.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Attribute.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Experience.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\MovementPoints.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Position.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Stats.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\RobotAbilities.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityFactory.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Heal.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\HitAround.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\RangedHit.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Teleport.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\BoardAbilityView.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityUI.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\StatusFactory.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\UnitStatuses.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Burning.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Shield.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Slow.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\BerserkStatus.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\inventory.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\itemFactory.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\HealthPotion.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\EnergyPotion.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\AttackPotion.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty\DifficultySettings.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\GameLauncher.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\GameMenu.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\FixedLevel.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\level.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\LevelBuilder.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\Spawner.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\LevelLoader.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\SaveSystem.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\JsonWriter.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\JsonReader.cpp" />
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils\EntityUtils.cpp" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\Cell.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\CellType.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\GameBoard.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\CombatSystem.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\EntitiesController.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\GameController.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\MovmentSystem.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\AIController.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\VisionSystem.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\CommandSystem.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Robot.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Unit.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\RobotFactory.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Team.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\Command.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\ConsoleInput.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\InputHandler.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\FileInputConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\ConsoleRenderer.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\RendererType.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\AbilityRender.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\RenderMode.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\BoardRenderer.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\StatsRenderer.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Attack.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Attribute.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Energy.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Experience.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Health.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\MovementPoints.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Speed.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Stats.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Vision.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\RobotAbilities.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Ability.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityFactory.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\AbilityType.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityWorldView.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\BoardAbilityView.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Heal.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\HitAround.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\RangedHit.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Teleport.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityUI.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\StatusFactory.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\UnitStatuses.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Status.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\BaseStatus.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\StatusType.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Burning.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Shield.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Slow.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Overload.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\BerserkStatus.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Inventory.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\Item.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\ItemType.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\ItemSlot.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\ItemFactory.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\HealthPotion.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\EnergyPotion.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\AttackPotion.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty\DifficultyModifier.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty\DifficultySettings.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty\DifficultyType.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\Game.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\Game.hpp" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\GameLauncher.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\GameMenu.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\MenuChoice.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\FixedLevel.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\GeneratedLevel.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\level.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\LevelBuilder.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\LevelProvider.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\Spawner.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\LevelLoader.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\SaveData.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\SaveSystem.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\AbilityData.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\CellData.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\FactoryData.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\ItemSlotData.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\LevelData.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\StatusData.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\UnitData.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\AbilityConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\ItemConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\StatusConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\StatsConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\RenderConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\RobotConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\FactoryConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\Cell_and_board_config.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\GameConfig.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils\EntityUtils.h" />
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include\json.hpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\build\ZERO_CHECK.vcxproj">
+      <Project>{8DA55E42-55BE-3ADA-8F3C-B2699F8A50FF}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
