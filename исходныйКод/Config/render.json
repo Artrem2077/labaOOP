@@ -1,0 +1,12 @@
+{
+    "player": " 🤖 ",
+    "enemy": " 🤐 ",
+    "friend": " 🤠 ",
+    "factory": " 🏭 ",
+    "impassable": "####",
+    "voidIcon": "    ",
+    "invisible": "????",
+    "color_enemy": "\u001b[41m\u001b[30m",
+    "color_impassable": "\u001b[43m\u001b[30m",
+    "color_status": "\u001b[46m\u001b[30m"
+}

@@ -1,0 +1,48 @@
+{
+  "levels": [
+    {
+      "width": 10,
+      "height": 5,
+      "playerStart": { "x": 1, "y": 1 },
+      "impassable": [
+        { "x": 3, "y": 1 },
+        { "x": 3, "y": 2 },
+        { "x": 3, "y": 3 },
+        { "x": 4, "y": 3 },
+        { "x": 5, "y": 4 }
+      ],
+      "statusCells": [
+        { "x": 2, "y": 2, "statuses": ["Burning", "Slow"] },
+        { "x": 6, "y": 2, "statuses": ["ItemDrop"] }
+      ],
+      "cellCosts": [
+        { "x": 4, "y": 1, "cost": 8 },
+        { "x": 5, "y": 1, "cost": 9 }
+      ],
+      "units": [
+        { "team": "friend", "x": 2, "y": 1, "rank": 1 },
+        { "team": "enemy", "x": 4, "y": 2, "rank": 2 }
+      ],
+      "factories": []
+    },
+    {
+      "width": 12,
+      "height": 6,
+      "playerStart": { "x": 1, "y": 1 },
+      "impassable": [
+        { "x": 4, "y": 0 },
+        { "x": 4, "y": 1 },
+        { "x": 4, "y": 2 },
+        { "x": 4, "y": 3 }
+      ],
+      "units": [
+        { "team": "enemy", "x": 9, "y": 2, "rank": 2 },
+        { "team": "enemy", "x": 10, "y": 1, "rank": 3 },
+        { "team": "friend", "x": 1, "y": 3, "rank": 2 }
+      ],
+      "factories": [
+        { "x": 2, "y": 3 }
+      ]
+    }
+  ]
+}

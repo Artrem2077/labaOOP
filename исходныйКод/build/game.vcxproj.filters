@@ -1,0 +1,477 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\star.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\Cell.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\GameBoard.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\CombatSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\EntitiesController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\GameController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\MovmentSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\AIController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\VisionSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\CommandSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Robot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Unit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\RobotFactory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\ConsoleInput.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\FileInputConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\ConsoleBaseRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\FileRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\AbilityRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\BoardRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\StatsRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Attribute.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Experience.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\MovementPoints.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Position.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Stats.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\RobotAbilities.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityFactory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Heal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\HitAround.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\RangedHit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Teleport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\BoardAbilityView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityUI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\StatusFactory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\UnitStatuses.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Burning.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Shield.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Slow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\BerserkStatus.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\inventory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\itemFactory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\HealthPotion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\EnergyPotion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\AttackPotion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty\DifficultySettings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\GameLauncher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\GameMenu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\FixedLevel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\level.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\LevelBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\Spawner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\LevelLoader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\SaveSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\JsonWriter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\JsonReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils\EntityUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\Cell.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\CellType.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\board\GameBoard.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\CombatSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\EntitiesController.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\GameController.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\MovmentSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\AIController.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\VisionSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\controler\CommandSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Robot.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Unit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\RobotFactory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\entities\Team.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\Command.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\ConsoleInput.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\InputHandler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\input\FileInputConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\ConsoleRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\RendererType.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\AbilityRender.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\RenderMode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\BoardRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\render\StatsRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Attack.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Attribute.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Energy.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Experience.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Health.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\MovementPoints.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Speed.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Stats.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\1laba\stats\Vision.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\RobotAbilities.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Ability.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityFactory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\AbilityType.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityWorldView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\BoardAbilityView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Heal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\HitAround.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\RangedHit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\onli_skils\Teleport.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\skills\AbilityUI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\StatusFactory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\UnitStatuses.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Status.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\BaseStatus.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\StatusType.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Burning.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Shield.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Slow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\Overload.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\Status\only_status\BerserkStatus.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Inventory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\Item.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\ItemType.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\ItemSlot.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\ItemFactory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\HealthPotion.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\EnergyPotion.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\2laba\inventory\Potion\AttackPotion.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty\DifficultyModifier.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty\DifficultySettings.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Difficulty\DifficultyType.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\Game.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\Game.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\GameLauncher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\GameMenu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\Game\MenuChoice.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\FixedLevel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\GeneratedLevel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\level.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\LevelBuilder.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\LevelProvider.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\level\Spawner.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\LevelLoader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\SaveData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\SaveSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\AbilityData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\CellData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\FactoryData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\ItemSlotData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\LevelData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\StatusData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\3laba\save\Data\UnitData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\AbilityConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\ItemConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\StatusConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\StatsConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\RenderConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\RobotConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\FactoryConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\Cell_and_board_config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\Config\GameConfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\utils\EntityUtils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\include\json.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\artre\OneDrive\Рабочий стол\Университет\програмирование\progjeckt\oop\росположение_3лабы\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{6D04ACE8-63AC-38EF-A111-1EFBDCE4903D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{535954C8-D2A2-3AB7-8FC5-B2B830E38186}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

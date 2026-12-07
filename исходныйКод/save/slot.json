@@ -1,0 +1,663 @@
+{
+  "difficulty": "Normal",
+  "level": {
+    "cells": [
+      {
+        "known": false,
+        "moveCost": 2,
+        "statuses": [
+          "Overload"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [
+          "Shield"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 5,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [
+          "Shield",
+          "Overload"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 2,
+        "statuses": [
+          "Slow"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [
+          "Shield"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [
+          "Shield"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [
+          "Burning",
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": true,
+        "moveCost": 2,
+        "statuses": [],
+        "type": "Impassable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": true,
+        "moveCost": 4,
+        "statuses": [],
+        "type": "Impassable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 2,
+        "statuses": [
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [
+          "Shield",
+          "Slow"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 5,
+        "statuses": [
+          "Shield"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [
+          "Shield",
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [
+          "Overload",
+          "Shield"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": true,
+        "moveCost": 2,
+        "statuses": [],
+        "type": "Impassable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [
+          "Overload",
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 5,
+        "statuses": [
+          "Burning",
+          "Shield"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 5,
+        "statuses": [
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [
+          "Slow"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 5,
+        "statuses": [
+          "Burning",
+          "Overload"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 5,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [
+          "Burning",
+          "Burning"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 2,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [
+          "Shield",
+          "Shield"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 2,
+        "statuses": [
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 5,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [
+          "Shield"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [
+          "ItemDrop",
+          "ItemDrop"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [
+          "Slow"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 3,
+        "statuses": [
+          "Burning"
+        ],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 6,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      },
+      {
+        "known": false,
+        "moveCost": 4,
+        "statuses": [],
+        "type": "Passable",
+        "visible": true
+      }
+    ],
+    "enemies": [
+      {
+        "abilities": [
+          {
+            "level": 1,
+            "type": "Heal"
+          }
+        ],
+        "attack": 20,
+        "energy": 40,
+        "exp": 0,
+        "hp": 80,
+        "inventory": [],
+        "maxEnergy": 40,
+        "maxHp": 80,
+        "maxSpeed": 10,
+        "pos": {
+          "x": 4,
+          "y": 1
+        },
+        "rank": 1,
+        "speed": 10,
+        "statuses": [],
+        "team": "Enemy",
+        "vision": 30
+      },
+      {
+        "abilities": [
+          {
+            "level": 1,
+            "type": "Heal"
+          }
+        ],
+        "attack": 20,
+        "energy": 40,
+        "exp": 0,
+        "hp": 80,
+        "inventory": [],
+        "maxEnergy": 40,
+        "maxHp": 80,
+        "maxSpeed": 10,
+        "pos": {
+          "x": 1,
+          "y": 1
+        },
+        "rank": 1,
+        "speed": 10,
+        "statuses": [],
+        "team": "Enemy",
+        "vision": 30
+      },
+      {
+        "abilities": [
+          {
+            "level": 1,
+            "type": "Teleport"
+          }
+        ],
+        "attack": 20,
+        "energy": 40,
+        "exp": 0,
+        "hp": 80,
+        "inventory": [],
+        "maxEnergy": 40,
+        "maxHp": 80,
+        "maxSpeed": 10,
+        "pos": {
+          "x": 8,
+          "y": 4
+        },
+        "rank": 1,
+        "speed": 10,
+        "statuses": [],
+        "team": "Enemy",
+        "vision": 30
+      },
+      {
+        "abilities": [
+          {
+            "level": 1,
+            "type": "Teleport"
+          }
+        ],
+        "attack": 20,
+        "energy": 40,
+        "exp": 0,
+        "hp": 80,
+        "inventory": [],
+        "maxEnergy": 40,
+        "maxHp": 80,
+        "maxSpeed": 10,
+        "pos": {
+          "x": 5,
+          "y": 0
+        },
+        "rank": 1,
+        "speed": 10,
+        "statuses": [],
+        "team": "Enemy",
+        "vision": 30
+      },
+      {
+        "abilities": [
+          {
+            "level": 1,
+            "type": "Heal"
+          }
+        ],
+        "attack": 20,
+        "energy": 40,
+        "exp": 0,
+        "hp": 80,
+        "inventory": [],
+        "maxEnergy": 40,
+        "maxHp": 80,
+        "maxSpeed": 10,
+        "pos": {
+          "x": 8,
+          "y": 2
+        },
+        "rank": 1,
+        "speed": 10,
+        "statuses": [],
+        "team": "Enemy",
+        "vision": 30
+      },
+      {
+        "abilities": [
+          {
+            "level": 1,
+            "type": "Teleport"
+          }
+        ],
+        "attack": 20,
+        "energy": 40,
+        "exp": 0,
+        "hp": 80,
+        "inventory": [],
+        "maxEnergy": 40,
+        "maxHp": 80,
+        "maxSpeed": 10,
+        "pos": {
+          "x": 2,
+          "y": 2
+        },
+        "rank": 1,
+        "speed": 10,
+        "statuses": [],
+        "team": "Player",
+        "vision": 30
+      },
+      {
+        "abilities": [
+          {
+            "level": 1,
+            "type": "Teleport"
+          }
+        ],
+        "attack": 20,
+        "energy": 40,
+        "exp": 0,
+        "hp": 80,
+        "inventory": [],
+        "maxEnergy": 40,
+        "maxHp": 80,
+        "maxSpeed": 10,
+        "pos": {
+          "x": 0,
+          "y": 3
+        },
+        "rank": 1,
+        "speed": 10,
+        "statuses": [],
+        "team": "Player",
+        "vision": 30
+      }
+    ],
+    "factories": [
+      {
+        "hp": 200,
+        "maxHp": 200,
+        "period": 5,
+        "pos": {
+          "x": 2,
+          "y": 3
+        },
+        "ticks": 0
+      },
+      {
+        "hp": 200,
+        "maxHp": 200,
+        "period": 5,
+        "pos": {
+          "x": 4,
+          "y": 3
+        },
+        "ticks": 0
+      }
+    ],
+    "height": 5,
+    "player": {
+      "abilities": [
+        {
+          "level": 1,
+          "type": "Teleport"
+        }
+      ],
+      "attack": 25,
+      "energy": 50,
+      "exp": 0,
+      "hp": 100,
+      "inventory": [
+        {
+          "count": 1,
+          "type": "AttackPotion"
+        }
+      ],
+      "maxEnergy": 50,
+      "maxHp": 100,
+      "maxSpeed": 20,
+      "pos": {
+        "x": 0,
+        "y": 0
+      },
+      "rank": 1,
+      "speed": 20,
+      "statuses": [
+        {
+          "param1": 1,
+          "param2": 0,
+          "type": "Overload"
+        }
+      ],
+      "team": "Player",
+      "vision": 30
+    },
+    "width": 10
+  },
+  "levelIndex": 0,
+  "modifiers": [
+    "NoAbilityUpgrade"
+  ]
+}

@@ -1,0 +1,10 @@
+^C:\USERS\ARTRE\ONEDRIVE\РАБОЧИЙ СТОЛ\УНИВЕРСИТЕТ\ПРОГРАМИРОВАНИЕ\PROGJECKT\OOP\РОСПОЛОЖЕНИЕ_3ЛАБЫ\BUILD\CMAKEFILES\49BA870509BA50169F74D6548D99666D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы" "-BC:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/artre/OneDrive/Рабочий стол/Университет/програмирование/progjeckt/oop/росположение_3лабы/build/GameLab.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
